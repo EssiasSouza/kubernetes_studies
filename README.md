@@ -1,2 +1,3 @@
-# kubernetes_studies
-This is my Kubernetes Repo of studies and expiriences
+# KUBERNETES STUDIES, NOTES AND EXPIRIENCES
+
+This is my Kubernetes Repo of studies, tips, notes and expiriences
